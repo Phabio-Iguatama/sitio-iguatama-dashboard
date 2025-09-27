@@ -1,0 +1,18 @@
+[
+  ["C1","C frente casa",688064.39,8754929.14,"","ornamentais","","Fase 2","cobertura (serrapilheira e palhada triturada)","",""  ],
+  ["C2","C entrada sitio",688071.1,8754938.56,"","ornamentais","","Fase 2","cobertura (serrapilheira e palhada triturada)","",""  ],
+  ["C3","C horta",688073.5,8754922.36,"","horta","","Fase 2","cobertura (serrapilheira e palhada triturada)","",""  ],
+  ["C4","C frente horta",688081.96,8754928.21,"","ornam./semen.","","Fase 2","cobertura (serrapilheira e palhada triturada)","",""  ],
+  ["C5","C cerca",688095.85,8754922.52,"","ro�a/milpa","","Fase 2","cobertura (serrapilheira e palhada triturada)","",""  ],
+  ["C6","C SAF",688076.97,8754908.63,"","SAF","","Fase 2","cobertura (serrapilheira e palhada triturada)","",""  ],
+  ["C7","C pomar",688090.21,8754903.86,"","frut�feras","","sem","sem, somente no p� da planta","",""  ],
+  ["C8","C mata",688080.23,8754874.13,"","frut�feras","","completo","sem, somente no p� da planta","",""  ],
+  ["C9","C borda mata sombra",688057.66,8754889.97,"","ro�a/milpa","","Fase 2","cobertura (serrapilheira e palhada triturada)","",""  ],
+  ["C10","C borda mata sol",688044.42,8754874.35,"","ro�a/milpa","","Fase 2","cobertura (serrapilheira e palhada triturada)","",""  ],
+  ["C11","C a�ude",688019.47,8754853.08,"","SAF horta","","Fase 1","sem, somente no p� da planta","",""  ],
+  ["C12","C pitaias",688012.1,8754933.8,"","ro�a/frut�feras","","Fase 1","sem, somente no p� da planta","",""  ],
+  ["C13","C ervas",688040.74,8754963.31,"","ervas medicinais","","Fase 1","sem, somente no p� da planta","",""  ],
+  ["C14","C coqueiros",688037.05,8754904.07,"","frut�feras ","","completo","sem","",""  ],
+  ["C15","C cactus lado sede",null,null,"","ornamentais","","Fase 1","sem","",""  ],
+  ["C16","C antiga pocilga",null,null,"","","","sem","adub, verde","",""  ]
+]

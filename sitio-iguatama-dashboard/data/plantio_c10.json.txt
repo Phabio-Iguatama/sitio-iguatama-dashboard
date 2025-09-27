@@ -1,0 +1,72 @@
+[
+ {
+   "id": "P10.1",
+   "Nome": "macaxeira",
+   "Esp�cie": "Manirot esculenta",
+   "Quant.": "6",
+   "Data": "",
+   "M�todo": "maniva",
+   "Espa�.": "",
+   "Fun��o": "aliment�cia"
+ },
+ {
+   "id": "P10.2",
+   "Nome": "gliricidia",
+   "Esp�cie": "Gliricidia sepium",
+   "Quant.": "5",
+   "Data": "",
+   "M�todo": "estaca",
+   "Espa�.": "1,5",
+   "Fun��o": "adub. Verde"
+ },
+ {
+   "id": "P10.3",
+   "Nome": "palma",
+   "Esp�cie": "Opuntia cochenil�fera",
+   "Quant.": "6",
+   "Data": "",
+   "M�todo": "estaca",
+   "Espa�.": "",
+   "Fun��o": "adub. Verde"
+ },
+ {
+   "id": "P10.4",
+   "Nome": "mamona",
+   "Esp�cie": "Ricinua communis",
+   "Quant.": "10",
+   "Data": "11/09",
+   "M�todo": "semente",
+   "Espa�.": "0,4",
+   "Fun��o": "adub. Verde"
+ },
+ {
+   "id": "P10.5",
+   "Nome": "feij�o mix",
+   "Esp�cie": "",
+   "Quant.": "8*",
+   "Data": "",
+   "M�todo": "semente",
+   "Espa�.": "0,3",
+   "Fun��o": "aliment�cia"
+ },
+ {
+   "id": "P10.6",
+   "Nome": "milho",
+   "Esp�cie": "Zea mays",
+   "Quant.": "8*",
+   "Data": "",
+   "M�todo": "semente",
+   "Espa�.": "0,5",
+   "Fun��o": "aliment�cia"
+ },
+ {
+   "id": "P10.7",
+   "Nome": "crotalaria",
+   "Esp�cie": "Crotalaria juncea",
+   "Quant.": "",
+   "Data": "",
+   "M�todo": "semente",
+   "Espa�.": "0,2",
+   "Fun��o": "adub. Verde"
+ }
+]

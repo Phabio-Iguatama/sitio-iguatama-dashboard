@@ -1,0 +1,52 @@
+[
+ {
+   "id": "P9.1",
+   "Nome": "macaxeira",
+   "Esp�cie": "Manirot esculenta",
+   "Quant.": 9,
+   "Data": "",
+   "M�todo": "maniva",
+   "Espa�.": "1,5",
+   "Fun��o": "aliment�cia"
+ },
+ {
+   "id": "P9.2",
+   "Nome": "gliricidia",
+   "Esp�cie": "Gliricidia sepium",
+   "Quant.": 1,
+   "Data": "",
+   "M�todo": "estaca",
+   "Espa�.": "1,5",
+   "Fun��o": "adub. Verde"
+ },
+ {
+   "id": "P9.3",
+   "Nome": "palma",
+   "Esp�cie": "Opuntia cochenil�fera",
+   "Quant.": 10,
+   "Data": "",
+   "M�todo": "estaca",
+   "Espa�.": "2",
+   "Fun��o": "adub. Verde"
+ },
+ {
+   "id": "P9.4",
+   "Nome": "mamona",
+   "Esp�cie": "Ricinua communis",
+   "Quant.": 14,
+   "Data": "11/09",
+   "M�todo": "semente",
+   "Espa�.": "0,4",
+   "Fun��o": "adub. Verde"
+ },
+ {
+   "id": "P9.5",
+   "Nome": "feij�o mix",
+   "Esp�cie": "",
+   "Quant.": null,
+   "Data": "",
+   "M�todo": "semente",
+   "Espa�.": "0,3",
+   "Fun��o": "aliment�cia"
+ }
+]

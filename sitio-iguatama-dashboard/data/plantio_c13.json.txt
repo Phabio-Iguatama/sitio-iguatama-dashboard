@@ -1,0 +1,62 @@
+[
+ {
+   "id": "P13.1",
+   "Nome": "citronela",
+   "Esp�cie": "Cymbopogon winterianus DC Stapf",
+   "Quant.": "25",
+   "Data": "",
+   "M�todo": "existente",
+   "Espa�.": "0,7",
+   "Fun��o": "medicinal"
+ },
+ {
+   "id": "P13.2",
+   "Nome": "palma",
+   "Esp�cie": "Opuntia cochenil�fera",
+   "Quant.": "5",
+   "Data": "",
+   "M�todo": "estaca",
+   "Espa�.": "1",
+   "Fun��o": "adub. Verde"
+ },
+ {
+   "id": "P13.3",
+   "Nome": "feij�o mix",
+   "Esp�cie": "",
+   "Quant.": "10",
+   "Data": "",
+   "M�todo": "semente",
+   "Espa�.": "0,5",
+   "Fun��o": "aliment�cia"
+ },
+ {
+   "id": "P13.4",
+   "Nome": "feij�o de porco",
+   "Esp�cie": "Canavalia ensiformis",
+   "Quant.": "25",
+   "Data": "",
+   "M�todo": "semente",
+   "Espa�.": "1",
+   "Fun��o": "adub. Verde"
+ },
+ {
+   "id": "P13.5",
+   "Nome": "moringa",
+   "Esp�cie": "Moringa oleifera",
+   "Quant.": "4",
+   "Data": "",
+   "M�todo": "estaca",
+   "Espa�.": "2,5",
+   "Fun��o": "adub. Verde"
+ },
+ {
+   "id": "P13.6",
+   "Nome": "mucuna",
+   "Esp�cie": "Stizolobium  aterrimum Piper e tracy",
+   "Quant.": "n",
+   "Data": "",
+   "M�todo": "semente",
+   "Espa�.": "",
+   "Fun��o": "adub. Verde"
+ }
+]
